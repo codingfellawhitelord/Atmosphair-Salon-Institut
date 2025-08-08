@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atmosphair Salon — Berber Hane</title>
+  <meta name="description" content="Atmosphair Salon — berber hane profesionale. Prerje, stilim, rruajtje dhe kujdes për flokët në një ambient relaksues." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✂️</text></svg>">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#e6a63b; --muted:#aeb8c3; --text:#f7fafc;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(160deg,#071022 0%, #0f1724 100%);color:var(--text);line-height:1.45}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;backdrop-filter: blur(6px)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#f3d8a6);display:flex;align-items:center;justify-content:center;color:#071022;font-weight:700;font-size:22px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-weight:600}
+    .hero{display:flex;flex-wrap:wrap;gap:24px;padding:36px 22px;align-items:center}
+    .hero-left{flex:1;min-width:260px}
+    h1{font-size:32px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:var(--accent);color:#071022;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.04)}
+    .hero-right{flex:0 1 360px;min-width:260px}
+    .img-placeholder{width:100%;aspect-ratio:4/3;border-radius:12px;background-image: url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=');background-size:cover;background-position:center;border:6px solid rgba(255,255,255,0.03)}
+    section{padding:26px 22px}
+    h2{margin:0 0 12px}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .service{background:var(--card);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .price{font-weight:800;color:var(--accent)}
+    footer{padding:18px 22px;border-top:1px solid rgba(255,255,255,0.03);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+    .contact-list{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .social a{color:var(--muted);text-decoration:none;margin-right:10px}
+    .grid-prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+    form.contact{display:flex;flex-direction:column;gap:10px;max-width:420px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text)}
+    button{padding:10px;border-radius:8px;border:0;background:var(--accent);color:#071022;font-weight:700;cursor:pointer}
+    @media(max-width:640px){
+      h1{font-size:26px}
+      .brand span{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">A</div>
+      <div>
+        <div style="font-weight:800">Atmosphair Salon</div>
+        <div style="font-size:12px;color:var(--muted)">Berberi • Stil • Kujdes flokësh</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Shërbimet</a>
+      <a href="#prices">Çmimet</a>
+      <a href="#about">Rreth</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <h1 id="hero-title">Mirësevini në Atmosphair Salon</h1>
+        <p class="lead">Prerje moderne, rruajtje klasike dhe kujdes personal në nje ambient të qetë. Rezervo online ose vij pa takim.</p>
+        <a class="cta" href="#contact">Rezervo tani</a>
+        <div class="cards" style="margin-top:18px">
+          <div class="card">
+            <strong>Orari i punës</strong>
+            <div style="color:var(--muted);margin-top:6px">H - P: 09:00 - 19:00<br>Sh: 09:00 - 15:00</div>
+          </div>
+          <div class="card">
+            <strong>Adresa</strong>
+            <div style="color:var(--muted);margin-top:6px">Rruga Kryesore 12, (qendër), [Qyteti]</div>
+          </div>
+          <div class="card">
+            <strong>Telefon / WhatsApp</strong>
+            <div style="color:var(--muted);margin-top:6px"><a href="tel:+35512345678" style="color:var(--text);text-decoration:none">+355 12 345 678</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="img-placeholder" role="img" aria-label="Atmosfera e salonit"></div>
+      </div>
+    </section>
+    <section id="services" aria-labelledby="serv-title">
+      <h2 id="serv-title">Shërbimet tona</h2>
+      <div class="services">
+        <div class="service">
+          <strong>Prerje burrash</strong>
+          <div style="color:var(--muted);margin:8px 0">Prerje moderne & stile klasike</div>
+          <div class="price">Nga 1000 Leke</div>
+        </div>
+        <div class="service">
+          <strong>Rruajtje & Shaving</strong>
+          <div style="color:var(--muted);margin:8px 0">Rruajtje me brusë, finishing profesional</div>
+          <div class="price">Nga 800 Leke</div>
+        </div>
+        <div class="service">
+          <strong>Modelime & Faust</strong>
+          <div style="color:var(--muted);margin:8px 0">Stilim me produkte premium</div>
+          <div class="price">Nga 600 Leke</div>
+        </div>
+        <div class="service">
+          <strong>Ngjyrosje e flokëve</strong>
+          <div style="color:var(--muted);margin:8px 0">Pre-treatments & toning</div>
+          <div class="price">Nga 2000 Leke</div>
+        </div>
+      </div>
+    </section>
+    <section id="prices">
+      <h2>Çmimet (udhëzues)</h2>
+      <div class="grid-prices">
+        <div class="card"><strong>Prerje standard</strong><div style="color:var(--muted)">30-45 min</div><div class="price">1000 Leke</div></div>
+        <div class="card"><strong>Prerje premium</strong><div style="color:var(--muted)">45-60 min</div><div class="price">1600 Leke</div></div>
+        <div class="card"><strong>Rruajtje</strong><div style="color:var(--muted)">15-25 min</div><div class="price">800 Leke</div></div>
+        <div class="card"><strong>Paketë Grooming</strong><div style="color:var(--muted)">Prerje + rruajtje + model</div><div class="price">2100 Leke</div></div>
+      </div>
+    </section>
+    <section id="about">
+      <h2>Rreth nesh</h2>
+      <p style="color:var(--muted)">Atmosphair Salon lindi për t'i dhënë përparësi stilit dhe përvojës. Ekip i trajnuar, produkte cilësore dhe atmosfera miqësore — perfshire këshillim personal për çdo klient.</p>
+    </section>
+    <section id="contact">
+      <h2>Kontakt & Rezervime</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:18px">
+        <div style="flex:1;min-width:260px">
+          <div style="margin-bottom:10px"><strong>Adresa:</strong> Rruga Kryesore 12, [Qyteti]</div>
+          <div style="margin-bottom:10px"><strong>Telefon / WhatsApp:</strong> <a href="https://wa.me/35512345678" style="color:var(--accent);text-decoration:none">+355 12 345 678</a></div>
+          <div style="margin-bottom:10px"><strong>Email:</strong> <a href="mailto:info@atmosphairsalon.al" style="color:var(--muted);text-decoration:none">info@atmosphairsalon.al</a></div>
+        </div>
+        <form class="contact" onsubmit="event.preventDefault(); alert('Faleminderit! Kemi marrë kërkesën tuaj.');">
+          <input type="text" placeholder="Emri juaj" required />
+          <input type="tel" placeholder="Telefoni (p.sh. +355 6...)" required />
+          <textarea placeholder="Mesazhi / kërkesa (p.sh. data dhe ora e preferuar)" rows="4"></textarea>
+          <button type="submit">Dërgo kërkesë</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div style="font-weight:800">Atmosphair Salon</div>
+      <div style="color:var(--muted)">Rruga Kryesore 12, [Qyteti]</div>
+    </div>
+    <div class="contact-list">
+      <div class="social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+      <div style="color:var(--muted);font-size:13px">© <span id="yr"></span> Atmosphair Salon</div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
